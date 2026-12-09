@@ -29,10 +29,9 @@ class TipoTest extends Pregunta
         // primero lo del padre: el texto de la pregunta
         parent::visualizarPregunta();
 
-        // metemos las 4 respuestas en un array y lo mezclamos
-        // para que salgan en un orden distinto cada vez
+        // metemos las 4 respuestas en un array
         $respuestas = [$this->correcta, $this->incorrecta1, $this->incorrecta2, $this->incorrecta3];
-        shuffle($respuestas);
+        shuffle($respuestas); // para que salgan en un orden distinto cada vez, se reordena el array al azar
 
         echo "<ul>";
         foreach ($respuestas as $respuesta) {
